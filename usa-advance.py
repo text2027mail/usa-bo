@@ -22,8 +22,8 @@ FETCH_TOMORROW = True
 
 # --- Dates for which we want ALL movies (target languages) ---
 SCRAPE_DATES = [
-     date(2026, 11, 19),
-     date(2026, 11, 20),
+     date(2026, 11, 27),
+     date(2026, 12, 4),
 ]
 
 # --- Force-run dates ---

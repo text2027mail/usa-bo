@@ -23,7 +23,7 @@ FETCH_TOMORROW = True
 # --- Dates for which we want ALL movies (target languages) ---
 SCRAPE_DATES = [
      date(2026, 12, 23),
-     date(2026, 12, 24),
+#    date(2026, 12, 24),
      date(2026, 12, 4),
 ]
 
@@ -36,9 +36,9 @@ FORCE_SCRAPE_DATES = [
 # --- Custom movies with extra language options ---
 CUSTOM_MOVIES = [
 #   {"movie_id": 244612, "date": date(2026, 8, 25)},    
-    {"movie_id": 248014, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
-    {"movie_id": 245446, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
-    {"movie_id": 248284, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
+#   {"movie_id": 248014, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
+#   {"movie_id": 245446, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
+#   {"movie_id": 248284, "date": date(2026, 11, 4), "add_extra_langs_shows": "all"},
 ]
 
 # --- File containing US zip codes (one per line) ---

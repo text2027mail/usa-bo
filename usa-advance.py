@@ -24,6 +24,7 @@ FETCH_TOMORROW = True
 SCRAPE_DATES = [
      date(2026, 12, 23),
      date(2026, 12, 24),
+     date(2027, 1, 12),
 ]
 
 # --- Force-run dates ---
